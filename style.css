@@ -1,0 +1,263 @@
+
+:root {
+    --fond-principal: #000000;
+    --fond-secondaire: #080D20;
+    --fond-carte: #10182b;
+    --couleur-texte: #FFFFFF;
+    --couleur-secondaire: #DDDDDD;
+    --couleur-titre: #FFE81F;
+    --couleur-accent: #3185ff;
+}
+
+body.theme-clair {
+    --fond-principal: #F4F0E6;
+    --fond-secondaire: #E5E1D8;
+    --fond-carte: #FFFFFF;
+    --couleur-texte: #171717;
+    --couleur-secondaire: #555555;
+    --couleur-titre: #806600;
+    --couleur-accent: #806600;
+}
+
+.navbar {
+    background-color:black;
+    padding:15px
+}
+
+.navbar-brand {
+    color:yellow;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing:2px
+}
+
+.nav-link {
+    color:white;
+    margin-left:15px;
+}
+
+.nav-link:hover {
+    color:yellow;
+}
+
+.hero h1 {
+    font-family: "Orbitron", sans-serif;
+    font-size:32px;
+    font-weight:700;
+    color:#FFE81F;
+    padding:3px;
+    letter-spacing: 3px;
+}
+
+.synopsis {
+    font-family: "Orbitron", sans-serif;
+    font-size:20px;
+    color:#FFE81F;
+    background: linear-gradient(
+        to bottom,
+        #000000,
+        #080D20
+    );
+    padding: 40px;
+}
+
+
+.perso {
+    background: linear-gradient(
+        to bottom,
+        #080D20,
+        #142B59
+    );
+    padding:40px;
+}
+
+.perso h2 {
+    font-family: "Orbitron", sans-serif;
+    font-weight:700;
+    color: #FFE81F;
+}
+
+
+.carte-lien {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.carte-lien .card {
+    background-color: #10182b;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 10px;
+    overflow: hidden;
+
+    transition: all 0.4s ease;
+}
+
+.carte-lien:hover .card {
+    transform: translateY(-10px) scale(1.03);
+    border-color: #3185ff;
+    box-shadow: 0 0 25px rgba(49, 133, 255, 0.5);
+}
+
+.carte-lien img {
+    transition: all 0.4s ease;
+}
+
+.carte-lien:hover img {
+    filter: brightness(1.15);
+}
+
+.carte-lien {
+    cursor: pointer;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+.personnages-page {
+    background: linear-gradient(
+        to bottom,
+        #000000 0%,
+        #080D20 40%,
+        #142B59 100%
+    );
+
+    color: white;
+    min-height: 100vh;
+}
+
+
+.titre-page {
+    color: #FFE500;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+.fiche-personnage {
+    padding: 30px;
+    background: rgba(15, 25, 48, 0.65);
+
+    border: 1px solid rgba(80, 130, 220, 0.25);
+    border-radius: 12px;
+
+    transition: all 0.4s ease;
+}
+
+
+.fiche-personnage h2 {
+    color: #FFE500;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.fiche-personnage h5 {
+    color: #75AFFF;
+    margin-bottom: 20px;
+}
+
+
+.fiche-personnage p {
+    color: #EEEEEE;
+    line-height: 1.7;
+}
+
+.photo-personnage {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+
+    transition: all 0.4s ease;
+}
+
+.fiche-personnage:hover {
+    transform: translateY(-5px);
+    border-color: #3185ff;
+
+    box-shadow: 0 0 25px rgba(49, 133, 255, 0.3);
+}
+
+.fiche-personnage:hover .photo-personnage {
+    filter: brightness(1.15);
+}
+
+
+.bouton-retour {
+    display: inline-block;
+    padding: 14px 28px;
+
+    color: #FFE500;
+    border: 1px solid #FFE500;
+    border-radius: 6px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: all 0.3s ease;
+}
+
+.bouton-retour:hover {
+    background: #FFE500;
+    color: black;
+    box-shadow: 0 0 20px rgba(255, 229, 0, 0.4);
+}
+
+
+.titre-page,
+.fiche-personnage h2 {
+    font-family: 'Orbitron', sans-serif;
+    color: #FFE500;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+
+.video-page {
+    min-height: 100vh;
+    background: linear-gradient(
+        to bottom,
+        #000000 0%,
+        #080D20 45%,
+        #142B59 100%
+    );
+    color: white;
+}
+
+.titre-page {
+    font-family: 'Orbitron', sans-serif;
+    color: #FFE500;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.texte-intro {
+    color: #DDDDDD;
+    font-size: 17px;
+}
+
+.video-container {
+    width: 100%;
+    max-width: 900px;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid #3185ff;
+    box-shadow: 0 0 25px rgba(49, 133, 255, 0.3);
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.footer {
+    background-color:#142B59;
+}
+
+.footer p {
+    color:white
+}

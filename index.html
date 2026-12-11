@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Découvrez Star Wars : Un nouvel espoir, son histoire et ses personnages.">
+
+    <title>Star Wars - Un nouvel espoir</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+
+                <a class="navbar-brand" href="index.html">
+                    STAR WARS
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavigation"
+                    aria-controls="menuNavigation" aria-expanded="false" aria-label="Ouvrir le menu">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuNavigation">
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="personnages.html">Personnages</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="annonce.html">Bande-annonce</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero position-relative text-white overflow-hidden" style="min-height:450px;">
+        <img src="images/fond.jpg" class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover z-n1">
+
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50 z-0"></div>
+        <div class="position-relative d-flex flex-column
+                justify-content-center align-items-center
+                text-center py-5" style="min-height: 450px;">
+            <h1 class="display-4 fw-bold z-1">IL Y A BIEN LONGTEMPS DANS UNE GALAXIE LOINTAINE...</h1>
+
+            <p class="lead col-lg-8 mb-4">
+                "Que la Force soit avec vous."
+            </p>
+            <a href="#Synopsis" class="btn btn-warning btn-lg px-4 me-2">Lire le synopsis</a>
+        </div>
+    </section>
+
+    <section class="synopsis text-white py-5" style="background-color:#000;">
+        <div class="container d-flex align-items-start gap-4">
+
+            <div>
+                <img src="images/affiche.jpg" alt="Affiche Star Wars" class="img-fluid" style="width: 330px;">
+            </div>
+
+            <div class="text-start">
+                <h2 class="synopsis">SYNOPSIS</h2>
+
+                <p><strong>Star Wars : Un Nouvel Espoir</strong></p>
+
+                <p>Année : 1977</p>
+
+                <p>Réalisateur : George Lucas</p>
+
+                <p>
+                    Luke Skywalker découvre un message secret de la princesse Leia.
+                    Accompagné d'Obi-Wan Kenobi et de Han Solo, il part dans une
+                    aventure pour sauver la galaxie de l'Empire et affronter
+                    le terrible Dark Vador.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="perso" class="perso py-5">
+        <div class="container">
+
+            <h2 class="text-center mb-5">
+                LES PERSONNAGES PRINCIPAUX
+            </h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3">
+                    <a href="personnages.html#luke" class="carte-lien">
+                        <div class="card h-100">
+                            <img src="images/luke.jpg" class="card-img-top" alt="Luke Skywalker">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Luke Skywalker</h5>
+                                <p class="card-text">
+                                    Un jeune fermier qui rêve de découvrir la galaxie
+                                    et rejoint la Rébellion.
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <a href="personnages.html#leia" class="carte-lien">
+                        <div class="card h-100">
+                            <img src="images/leia.jpg" class="card-img-top" alt="Princesse Leia">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Leia Organa</h5>
+                                <p class="card-text">
+                                    Une princesse courageuse qui lutte contre l'Empire.
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <a href="personnages.html#han" class="carte-lien">
+                        <div class="card h-100">
+                            <img src="images/hansolo.jpg" class="card-img-top" alt="Han Solo">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Han Solo</h5>
+                                <p class="card-text">
+                                    Un contrebandier qui accompagne Luke dans son aventure.
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <a href="personnages.html#vador" class="carte-lien">
+                        <div class="card h-100">
+                            <img src="images/darkvador.jpg" class="card-img-top" alt="Dark Vador">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Dark Vador</h5>
+                                <p class="card-text">
+                                    Un puissant seigneur Sith au service de l'Empire.
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer text-center d-flex flex-column">
+            <p>Site crée pour le BTS CIEL, 2026, par Adam.</p>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
